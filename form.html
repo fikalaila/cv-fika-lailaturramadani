@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendaftaran Pelamar</title>
+    <link rel="stylesheet" href="form_style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="page-bg"></div>
+
+    <div class="form-wrapper">
+        <div class="form-box">
+            <div class="form-head">
+                <div>
+                    <p class="section-label">Formulir Lamaran</p>
+                    <h1>Form Pendaftaran Pelamar</h1>
+                    <p>Silakan isi data diri dan pengalaman Anda untuk melengkapi lamaran kerja.</p>
+                </div>
+                <a href="index.html" class="btn-secondary">Kembali ke CV</a>
+            </div>
+
+            <form id="registrationForm">
+                <div class="field-grid">
+                    <div class="field-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="nim">NIM</label>
+                        <input type="text" id="nim" name="nim" placeholder="Contoh: 2401010024" required>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="contoh@mail.com" required>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="telepon">Nomor Telepon</label>
+                        <input type="tel" id="telepon" name="telepon" placeholder="+62 812 3456 7890" required>
+                    </div>
+
+                    <div class="field-group full-width">
+                        <label for="alamat">Alamat</label>
+                        <textarea id="alamat" name="alamat" rows="4" placeholder="Masukkan alamat lengkap" required></textarea>
+                    </div>
+
+                    <div class="field-group full-width">
+                        <label>Jenis Kelamin</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="gender" value="Perempuan" checked> Perempuan</label>
+                            <label><input type="radio" name="gender" value="Laki-laki">Laki-laki</label>
+                        </div>
+                    </div>
+
+                    <div class="field-group full-width">
+                        <label for="jurusan">Jurusan / Program Studi</label>
+                        <input type="text" id="jurusan" name="jurusan" placeholder="Teknologi Rekayasa Perangkat Lunak" required>
+                    </div>
+
+                    <div class="field-group full-width">
+                        <label for="keahlian">Keahlian Utama</label>
+                        <input type="text" id="keahlian" name="keahlian" placeholder="Contoh: HTML, CSS, JavaScript" required>
+                    </div>
+
+                    <div class="field-group full-width">
+                        <label for="pengalaman">Pengalaman Singkat</label>
+                        <textarea id="pengalaman" name="pengalaman" rows="4" placeholder="Tuliskan pengalaman organisasi, akademik, atau proyek" required></textarea>
+                    </div>
+                </div>
+
+                <div class="button-row">
+                    <button type="submit" class="btn-submit">Kirim Lamaran</button>
+                    <button type="reset" class="btn-reset">Reset</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('✅ Data berhasil disimpan! Ini hanya contoh tampilan.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
